@@ -371,6 +371,13 @@ button.btn {
   line-height: 1.65;
 }
 
+.section-note {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-top: -8px;
+  margin-bottom: 28px;
+}
+
 /* ─── Resources ────────────────────────────────────────────── */
 
 .resource-block {
